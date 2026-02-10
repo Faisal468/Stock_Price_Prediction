@@ -1,5 +1,11 @@
 # 📈 Stock Price Prediction Using LSTM with Interactive Dashboard
 
+
+
+
+
+
+
 A comprehensive machine learning project that predicts stock closing prices using LSTM neural networks and visualizes predictions through an interactive Plotly Dash dashboard.
 
 ## 🎯 Project Overview
@@ -41,7 +47,8 @@ Stock Price/
 1. **Clone or navigate to the project directory**
 
 ```bash
-cd "d:\Projects\Python\Stock Price"
+https://github.com/Faisal468/Stock_Price_Prediction.git
+
 ```
 
 2. **Create a virtual environment (recommended)**
